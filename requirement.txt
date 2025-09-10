@@ -1,0 +1,45 @@
+# Core LangGraph and LangChain dependencies
+langgraph>=0.0.40
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.20
+
+# Google Gemini integration
+langchain-google-genai>=1.0.0
+google-generativeai>=0.3.0
+
+# LangSmith for tracing
+langsmith>=0.0.40
+
+# Tavily search tool
+tavily-python>=0.3.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+
+# HTTP requests (used by various tools)
+requests>=2.31.0
+
+# Async support
+aiohttp>=3.8.0
+
+# JSON handling and data processing
+pydantic>=2.0.0
+
+# Logging and utilities
+colorama>=0.4.6
+rich>=13.0.0
+
+# Optional: For better debugging and development
+ipython>=8.0.0
+jupyter>=1.0.0
+
+# Security and encryption (often required by API clients)
+cryptography>=41.0.0
+
+# For handling different file types (if needed)
+pypdf>=3.0.0
+python-multipart>=0.0.6
+
+# Async event loop management
+nest-asyncio>=1.5.0
